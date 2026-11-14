@@ -1,4 +1,8 @@
 export const tobogane = [
+  { id: 24, nume: 'Rainbow', pret: 700, lungime: 7.5, latime: 5, inaltime: 6, imagine: '/tobogane/images/tob24.png' },
+  { id: 25, nume: 'Dino', pret: 650, lungime: 7, latime: 5, inaltime: 6, imagine: '/tobogane/images/tob25.png' },
+  { id: 26, nume: 'Lego', pret: 600, lungime: 7, latime: 6, inaltime: 4.5, imagine: '/tobogane/images/tob26.png' },
+  { id: 27, nume: 'KPop', pret: 550, lungime: 6, latime: 4, inaltime: 5.5, imagine: '/tobogane/images/tob27.jpg' },
   { id: 1, nume: 'Frozen', pret: 750, lungime: 8.5, latime: 4.5, inaltime: 6.5, imagine: '/tobogane/images/tob1.jpg' },
   { id: 2, nume: 'Minecraft', pret: 750, lungime: 8.5, latime: 4.5, inaltime: 6.5, imagine: '/tobogane/images/tob2.jpg' },
   { id: 3, nume: 'Sonic', pret: 750, lungime: 8.5, latime: 4.5, inaltime: 6.5, imagine: '/tobogane/images/tob3.jpg' },
@@ -21,9 +25,7 @@ export const tobogane = [
   { id: 21, nume: 'Cars', pret: 850, lungime: 9, latime: 6, inaltime: 7, imagine: '/tobogane/images/tob21.jpg' },
   { id: 22, nume: 'Pink', pret: 750, lungime: 8, latime: 6, inaltime: 7, imagine: '/tobogane/images/tob22.jpg' },
   { id: 23, nume: 'Multiplayer', pret: 800, lungime: 8, latime: 10, inaltime: 7, imagine: '/tobogane/images/tob23.jpg' },
-  { id: 24, nume: 'Rainbow', pret: 700, lungime: 8, latime: 5, inaltime: 6, imagine: '/tobogane/images/tob24.png' },
-  { id: 25, nume: 'Dinozaur', pret: 700, lungime: 7.5, latime: 5, inaltime: 6, imagine: '/tobogane/images/tob25.png' },
-  { id: 26, nume: 'Lego', pret: 650, lungime: null, latime: null, inaltime: null, imagine: '/tobogane/images/tob26.png' },
+  
 ]
 
 export const jocuri = [
