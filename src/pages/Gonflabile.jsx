@@ -49,7 +49,7 @@ function GonflabilCard({ item, index, category, expandedId, onToggle }) {
           alt={category === 'jocuri' ? `${item.nume} — jocuri gonflabile de închiriat, Michelino Satu Mare` : `${item.nume}, tobogan gonflabil pentru petreceri în Satu Mare`}
           loading={index < 4 ? 'eager' : 'lazy'}
           decoding="async"
-          className={`h-40 w-full rounded-t-3xl sm:h-56 lg:h-64 ${item.fit === 'contain' ? 'bg-white p-2 object-contain' : 'object-cover'} ${isExpanded ? 'max-md:h-[52vh]' : ''}`}
+          className={`h-auto max-h-[300px] w-full rounded-t-3xl object-contain sm:max-h-[400px] ${item.fit === 'contain' ? 'bg-white p-2' : ''}`}
         />
         <div className="p-6">
           <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
