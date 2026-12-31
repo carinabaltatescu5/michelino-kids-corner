@@ -61,7 +61,7 @@ export default function ContactSection({ level }) {
                 <a className={linkClass} href="mailto:salut@michelino.ro"><Mail size={20} />
 mihaela_simma@yahoo.com</a>
                 <a className={linkClass} href="tel:+40740123456"><Phone size={20} /> 0740 862 297  /  0743 608 355</a>
-                <a className={linkClass} href="https://www.facebook.com/MichelinoKidsCorner"><FacebookIcon size={20} /> @MichelinoKidsCorner</a>
+                <a className={linkClass} href="https://www.facebook.com/michelino.juniorclub"><FacebookIcon size={20} /> @michelino.juniorclub</a>
                 <div className="flex items-center gap-3 px-2 py-1 text-slate-900"><MapPin size={20} /> <span>Strada Pinului 5, Satu Mare, Romania</span></div>
               </div>
               <Balloon color="#f9c9d4" className="absolute -right-5 -top-16 hidden w-12 rotate-12 sm:block" />
