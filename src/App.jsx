@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import { ArrowLeft, Sparkles } from 'lucide-react'
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import Navbar from './components/Navbar'
 import HomePage from './home_page'
 import Services from './pages/Services'
@@ -109,6 +110,7 @@ function App() {
         </main>
         
       </div>
+      <Analytics />
     </BrowserRouter>
   )
 }
